@@ -176,6 +176,15 @@ Contributions are welcome! Please follow these guidelines:
 
 ---
 
+## 🙏 Acknowledgments
+
+- **IBM AI Fairness 360** team for the comprehensive toolkit
+- **ProPublica** for making the COMPAS dataset publicly available
+- **PLP Academy** for the AI for Software Engineering program
+- The open-source community for continuous support and contributions
+
+---
+
 ## 🪄 Author
 **Hayu Yonatan**  
 AI for Software Engineering — PLP Academy  
