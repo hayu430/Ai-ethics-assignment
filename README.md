@@ -125,11 +125,11 @@ After Mitigation (Reweighing):
 ---
 
 ## 🪄 Author
-**Bikila Keneni**  
+**Hayu Yonatan**  
 AI for Software Engineering — PLP Academy  
 © 2025
 
 ---
 
 ## 📜 License
-MIT License © 2025 Bikila Keneni
+MIT License © 2025 Hayu Yonatan
