@@ -1,5 +1,9 @@
 # 🌍⚖️ AI Ethics Assignment — Designing Responsible and Fair AI Systems
 
+[![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](https://python.org)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![AI Fairness 360](https://img.shields.io/badge/AI%20Fairness%20360-Latest-orange.svg)](https://aif360.mybluemix.net/)
+
 This project explores **ethical AI design**, focusing on fairness, transparency, and accountability using IBM’s **AI Fairness 360** toolkit.  
 The goal is to audit and mitigate bias in real-world datasets — specifically the **COMPAS Recidivism Dataset** — and demonstrate practical ethical principles for AI.
 
