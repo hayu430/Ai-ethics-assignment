@@ -95,6 +95,8 @@ pip install -r requirements.txt
 
 ## 🚀 Usage
 
+### Option 1: Local Python Environment
+
 ```bash
 # Run the audit script
 python src/audit_fairness.py
@@ -103,7 +105,19 @@ python src/audit_fairness.py
 or open the notebook:
 
 ```bash
-jupyter notebook notebooks/01_fairness_audit.ipynb
+jupyter notebook notebooks/01_bias_audit.ipynb
+```
+
+### Option 2: Docker Container
+
+```bash
+# Build the Docker image
+docker build -t ai-ethics-fairness .
+
+# Run the container
+docker run -it --rm -p 8888:8888 ai-ethics-fairness
+
+# Access Jupyter at http://localhost:8888
 ```
 
 ---
