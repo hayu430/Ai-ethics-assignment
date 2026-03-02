@@ -47,22 +47,20 @@ The dataset contains demographic and criminal history information about defendan
 ## ⚙️ Project Structure
 
 ```
-ai-ethics-assignment/
+AI-Ethics-Fairness/
 │
-├── data/
-│   └── compas-scores-two-years.csv
+├── 📁 notebooks/
+│   └── 01_bias_audit.ipynb          # Main analysis notebook
 │
-├── notebooks/
-│   ├── 01_fairness_audit.ipynb
+├── 📁 reports/
+│   ├── ai_ethics_report.md          # Detailed ethics report
+│   └── ethical_ai_healthcare.md     # Healthcare AI ethics
 │
-├── src/
-│   └── audit_fairness.py
-│
-├── reports/
-│   └── AI_Ethics_Assignment_Report.md
-│
-├── requirements.txt
-└── README.md
+├── 📄 ai_ethics_report.pdf          # PDF version of report
+├── 📄 Dockerfile                    # Container configuration
+├── 📄 requirements.txt              # Python dependencies
+├── 📄 .gitignore                    # Git ignore rules
+└── 📄 README.md                     # This file
 ```
 
 ---
