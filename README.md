@@ -7,6 +7,19 @@
 This project explores **ethical AI design**, focusing on fairness, transparency, and accountability using IBM’s **AI Fairness 360** toolkit.  
 The goal is to audit and mitigate bias in real-world datasets — specifically the **COMPAS Recidivism Dataset** — and demonstrate practical ethical principles for AI.
 
+## 📋 Table of Contents
+
+- [Overview](#-overview)
+- [Dataset](#-dataset)
+- [Project Structure](#-project-structure)
+- [Installation](#-installation)
+- [Usage](#-usage)
+- [Example Results](#-example-results)
+- [Tools Used](#-tools-used)
+- [Ethical Guidelines Applied](#-ethical-guidelines-applied)
+- [Author](#-author)
+- [License](#-license)
+
 ---
 
 ## 🧠 Overview
