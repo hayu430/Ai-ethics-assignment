@@ -56,6 +56,12 @@ ai-ethics-assignment/
 
 ## 🧩 Installation
 
+### Prerequisites
+- Python 3.8 or higher
+- Git
+
+### Setup Instructions
+
 ```bash
 # Clone the repository
 git clone https://github.com/<your-username>/ai-ethics-assignment.git
@@ -63,7 +69,12 @@ cd ai-ethics-assignment
 
 # Create a virtual environment
 python -m venv venv
-source venv/Scripts/activate  # on Windows
+
+# Activate virtual environment
+# On Windows:
+venv\Scripts\activate
+# On macOS/Linux:
+source venv/bin/activate
 
 # Install dependencies
 pip install -r requirements.txt
